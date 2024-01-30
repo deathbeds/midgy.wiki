@@ -14,6 +14,13 @@ why not?
 
 ## have more fun writing markdown
 
+> My hope is that the ability to make explanations more natural 
+will cause more programmers to discover the joys
+of literate programming, because I believe it’s quite a
+pleasure to combine verbal and mathematical skills; but
+perhaps I’m hoping for too much.
+>> literate programming - donald knuth
+
 markdown has seen remarkable adoption through social coding platforms.
 knowledge of markdown is a modern literacy to contribute to most plain text editors.
 the pervasive adoption and general inclusion of all programming languages makes it
@@ -30,6 +37,10 @@ represent the execution and display of markdown source.
 this co-development is also strong early in research because that act is literally turns words into code.
 
 ## improving the writing experience
+
+> There is, finally between science and literature, a third margin
+which science must reconquer, that of pleasure.
+>> science vs literature - roland barthes
 
 flow in writing is so important.
 when we are write literate programs we context switch between code and narrative.
